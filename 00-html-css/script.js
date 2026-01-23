@@ -33,3 +33,12 @@ const jobsListingSection = document.querySelector('.jobs-listings');
             element.disabled = true
         }
     })
+
+
+
+
+const filterTechnology = document.querySelector('#filter-technology')
+
+filterTechnology.addEventListener('change', function () {
+  console.log(filterTechnology.value)
+})
